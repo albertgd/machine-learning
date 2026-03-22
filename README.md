@@ -1,6 +1,6 @@
 # Cryptocurrency Investment Analysis
 
-Capstone project by **Albert Garcia Diaz**
+Capstone project by **Albert Garcia Diaz** from EPFL
 
 Unsupervised machine learning analysis of 9,000+ cryptocurrencies to identify clusters of coins with similar characteristics, and surface candidates worth investigating for investment.
 
